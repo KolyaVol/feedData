@@ -1,5 +1,80 @@
 [
   {
+    "id": "1795942946849-djeed3g",
+    "date": "2026-11-30",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Рис",
+            "grams": 131
+          },
+          {
+            "product": "Хурма",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Говядина ",
+            "grams": 0
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 0
+          },
+          {
+            "product": "Морковь",
+            "grams": 0
+          },
+          {
+            "product": "Перец",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кефир ",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Творожное суфле ",
+            "grams": 0
+          },
+          {
+            "product": "Грецкие орехи",
+            "grams": 0
+          },
+          {
+            "product": "Йогурт",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Кунжутное "
+  },
+  {
     "id": "1795852122233-e0iv2ja",
     "date": "2026-11-29",
     "meals": [
@@ -97,81 +172,6 @@
       }
     ],
     "notes": "Оливковое "
-  },
-  {
-    "id": "1795942946849-djeed3g",
-    "date": "2026-11-30",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Рис",
-            "grams": 0
-          },
-          {
-            "product": "Хурма",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Говядина ",
-            "grams": 0
-          },
-          {
-            "product": "Мультизлаковая каша",
-            "grams": 0
-          },
-          {
-            "product": "Морковь",
-            "grams": 0
-          },
-          {
-            "product": "Перец",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Кефир ",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Творожное суфле ",
-            "grams": 0
-          },
-          {
-            "product": "Грецкие орехи",
-            "grams": 0
-          },
-          {
-            "product": "Йогурт",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Кунжутное "
   },
   {
     "id": "1795796010425-4aq5u3q",
