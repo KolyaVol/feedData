@@ -1,5 +1,88 @@
 [
   {
+    "id": "1796113781493-0z61f10",
+    "date": "2026-12-02",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Кукуруза",
+            "grams": 0
+          },
+          {
+            "product": "Киви",
+            "grams": 35
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Форель ",
+            "grams": 0
+          },
+          {
+            "product": "Тыква",
+            "grams": 0
+          },
+          {
+            "product": "Перец",
+            "grams": 0
+          },
+          {
+            "product": "Брокколи",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Биолакт ",
+            "grams": 0
+          },
+          {
+            "product": "Яблоко",
+            "grams": 0
+          },
+          {
+            "product": "Груша",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Грецкие орехи",
+            "grams": 0
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Кунжутное "
+  },
+  {
     "id": "1796027745895-16zm3vx",
     "date": "2026-12-01",
     "meals": [
@@ -81,89 +164,6 @@
       }
     ],
     "notes": "Оливковое "
-  },
-  {
-    "id": "1796113781493-0z61f10",
-    "date": "2026-12-02",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Кукуруза",
-            "grams": 0
-          },
-          {
-            "product": "Киви",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Форель ",
-            "grams": 0
-          },
-          {
-            "product": "Тыква",
-            "grams": 0
-          },
-          {
-            "product": "Перец",
-            "grams": 0
-          },
-          {
-            "product": "Брокколи",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Биолакт ",
-            "grams": 0
-          },
-          {
-            "product": "Яблоко",
-            "grams": 0
-          },
-          {
-            "product": "Груша",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Йогурт ",
-            "grams": 0
-          },
-          {
-            "product": "Грецкие орехи",
-            "grams": 0
-          },
-          {
-            "product": "Кефирное суфле",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Кунжутное "
   },
   {
     "id": "1795942946849-djeed3g",
