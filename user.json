@@ -75,7 +75,7 @@
         "entries": [
           {
             "product": "Йогурт ",
-            "grams": 0
+            "grams": 100
           },
           {
             "product": "Грецкие орехи",
@@ -87,7 +87,7 @@
           },
           {
             "product": "Шпинат",
-            "grams": 0
+            "grams": 3
           }
         ]
       }
