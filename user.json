@@ -1,5 +1,92 @@
 [
   {
+    "id": "1796371748627-9q1k6j7",
+    "date": "2026-12-05",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Рис",
+            "grams": 260
+          },
+          {
+            "product": "Киви",
+            "grams": 40
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Перец",
+            "grams": 0
+          },
+          {
+            "product": "Картофель",
+            "grams": 0
+          },
+          {
+            "product": "Тыква",
+            "grams": 0
+          },
+          {
+            "product": "Баклажан",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Банан",
+            "grams": 0
+          },
+          {
+            "product": "Рис",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Грецкие орехи ",
+            "grams": 0
+          },
+          {
+            "product": "Йогурт",
+            "grams": 0
+          },
+          {
+            "product": "Творожное суфле",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Оливковое "
+  },
+  {
     "id": "1796282312055-4221tcn",
     "date": "2026-12-04",
     "meals": [
@@ -83,7 +170,7 @@
           },
           {
             "product": "Творожное суфле",
-            "grams": 0
+            "grams": 57
           },
           {
             "product": "Шпинат",
@@ -93,93 +180,6 @@
       }
     ],
     "notes": "Кунжутное "
-  },
-  {
-    "id": "1796371748627-9q1k6j7",
-    "date": "2026-12-05",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Рис",
-            "grams": 0
-          },
-          {
-            "product": "Киви",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
-            "product": "Перец",
-            "grams": 0
-          },
-          {
-            "product": "Картофель",
-            "grams": 0
-          },
-          {
-            "product": "Тыква",
-            "grams": 0
-          },
-          {
-            "product": "Баклажан",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
-            "product": "Банан",
-            "grams": 0
-          },
-          {
-            "product": "Кефирное суфле",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Грецкие орехи ",
-            "grams": 0
-          },
-          {
-            "product": "Йогурт",
-            "grams": 0
-          },
-          {
-            "product": "Творожное суфле",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Оливковое "
   },
   {
     "id": "1796190725340-n8pedp3",
