@@ -96,7 +96,11 @@
         "kind": "morning",
         "entries": [
           {
-            "product": "",
+            "product": "Гречка",
+            "grams": 0
+          },
+          {
+            "product": "Хурма",
             "grams": 0
           }
         ]
