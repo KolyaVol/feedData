@@ -25,11 +25,11 @@
         "entries": [
           {
             "product": "Кролик ",
-            "grams": 0
+            "grams": 50
           },
           {
             "product": "Перец",
-            "grams": 0
+            "grams": 24
           },
           {
             "product": "Картофель",
@@ -41,7 +41,7 @@
           },
           {
             "product": "Баклажан",
-            "grams": 0
+            "grams": 35
           }
         ]
       },
