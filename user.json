@@ -59,20 +59,12 @@
             "grams": 30
           },
           {
-            "product": "Банан",
-            "grams": 0
-          },
-          {
             "product": "Кукуруза",
-            "grams": 102
+            "grams": 51
           },
           {
             "product": "Тыква",
             "grams": 28
-          },
-          {
-            "product": "Творог",
-            "grams": 0
           }
         ]
       },
