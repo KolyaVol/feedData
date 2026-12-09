@@ -25,15 +25,11 @@
         "entries": [
           {
             "product": "Говядина ",
-            "grams": 0
+            "grams": 47
           },
           {
             "product": "Кус кус с овощами",
-            "grams": 0
-          },
-          {
-            "product": "Кабачок",
-            "grams": 0
+            "grams": 80
           }
         ]
       },
@@ -44,7 +40,7 @@
         "entries": [
           {
             "product": "Творог ",
-            "grams": 0
+            "grams": 65
           },
           {
             "product": "Овсянка",
@@ -52,7 +48,7 @@
           },
           {
             "product": "Персик",
-            "grams": 0
+            "grams": 50
           }
         ]
       },
