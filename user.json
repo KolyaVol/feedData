@@ -68,6 +68,10 @@
           {
             "product": "Рис",
             "grams": 73
+          },
+          {
+            "product": "Грецкие орехи",
+            "grams": 4
           }
         ]
       }
@@ -100,7 +104,7 @@
         "entries": [
           {
             "product": "Хек",
-            "grams": 0
+            "grams": 56
           },
           {
             "product": "Кабачок",
