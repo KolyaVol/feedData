@@ -114,7 +114,7 @@
         "kind": "evening",
         "entries": [
           {
-            "product": "",
+            "product": "Творог ",
             "grams": 0
           }
         ]
@@ -126,6 +126,10 @@
         "entries": [
           {
             "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Грецкие орехи",
             "grams": 0
           }
         ]
