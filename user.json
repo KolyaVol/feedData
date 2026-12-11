@@ -1,5 +1,80 @@
 [
   {
+    "id": "1796904664864-3o88mox",
+    "date": "2026-12-11",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Гречка",
+            "grams": 0
+          },
+          {
+            "product": "Киви",
+            "grams": 30
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Хек",
+            "grams": 56
+          },
+          {
+            "product": "Кабачок",
+            "grams": 0
+          },
+          {
+            "product": "Перец",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Творог ",
+            "grams": 0
+          },
+          {
+            "product": "Яблоко",
+            "grams": 0
+          },
+          {
+            "product": "Гречка",
+            "grams": 107
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Грецкие орехи",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Оливковое "
+  },
+  {
     "id": "1796802326419-s4hppqz",
     "date": "2026-12-10",
     "meals": [
@@ -67,7 +142,7 @@
           },
           {
             "product": "Рис",
-            "grams": 73
+            "grams": 58
           },
           {
             "product": "Грецкие орехи",
@@ -77,77 +152,6 @@
       }
     ],
     "notes": "Кунжутное "
-  },
-  {
-    "id": "1796904664864-3o88mox",
-    "date": "2026-12-11",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Гречка",
-            "grams": 0
-          },
-          {
-            "product": "Киви",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Хек",
-            "grams": 56
-          },
-          {
-            "product": "Кабачок",
-            "grams": 0
-          },
-          {
-            "product": "Перец",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Творог ",
-            "grams": 0
-          },
-          {
-            "product": "Яблоко",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Йогурт ",
-            "grams": 0
-          },
-          {
-            "product": "Грецкие орехи",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Оливковое "
   },
   {
     "id": "1796735606579-kx07de3",
