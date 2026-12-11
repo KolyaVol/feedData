@@ -44,11 +44,11 @@
         "entries": [
           {
             "product": "Творог ",
-            "grams": 0
+            "grams": 70
           },
           {
             "product": "Яблоко",
-            "grams": 57
+            "grams": 45
           },
           {
             "product": "Гречка",
@@ -56,7 +56,7 @@
           },
           {
             "product": "Груша",
-            "grams": 38
+            "grams": 32
           }
         ]
       },
