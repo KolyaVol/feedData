@@ -42,6 +42,10 @@
           {
             "product": "Цветная капуста",
             "grams": 36
+          },
+          {
+            "product": "Кефир",
+            "grams": 115
           }
         ]
       },
@@ -52,7 +56,7 @@
         "entries": [
           {
             "product": "Кефир ",
-            "grams": 0
+            "grams": 107
           },
           {
             "product": "Яблоко",
