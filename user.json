@@ -1,5 +1,84 @@
 [
   {
+    "id": "1797145528982-g8r3pls",
+    "date": "2026-12-14",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 156
+          },
+          {
+            "product": "Киви",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Макароны",
+            "grams": 0
+          },
+          {
+            "product": "Брокколи",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 0
+          },
+          {
+            "product": "Груша",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Творожное суфле",
+            "grams": 0
+          },
+          {
+            "product": "Грецкие орехи",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Кунжутное "
+  },
+  {
     "id": "1797075015791-kp2ssng",
     "date": "2026-12-13",
     "meals": [
@@ -93,85 +172,6 @@
       }
     ],
     "notes": "Оливковое "
-  },
-  {
-    "id": "1797145528982-g8r3pls",
-    "date": "2026-12-14",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Мультизлаковая каша",
-            "grams": 0
-          },
-          {
-            "product": "Киви",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
-            "product": "Макароны",
-            "grams": 0
-          },
-          {
-            "product": "Брокколи",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
-            "product": "Мультизлаковая каша",
-            "grams": 0
-          },
-          {
-            "product": "Груша",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Йогурт ",
-            "grams": 0
-          },
-          {
-            "product": "Творожное суфле",
-            "grams": 0
-          },
-          {
-            "product": "Грецкие орехи",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Кунжутное "
   },
   {
     "id": "1796974611694-ye58adq",
