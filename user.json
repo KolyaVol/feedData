@@ -14,7 +14,7 @@
           },
           {
             "product": "Киви",
-            "grams": 0
+            "grams": 30
           }
         ]
       },
@@ -77,6 +77,57 @@
       }
     ],
     "notes": "Кунжутное "
+  },
+  {
+    "id": "1797234271621-5h2hyzh",
+    "date": "2026-12-15",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": ""
   },
   {
     "id": "1797075015791-kp2ssng",
