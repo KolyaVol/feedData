@@ -111,7 +111,11 @@
         "kind": "lunch",
         "entries": [
           {
-            "product": "",
+            "product": "Брокколи ",
+            "grams": 0
+          },
+          {
+            "product": "Кабачок",
             "grams": 0
           }
         ]
