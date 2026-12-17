@@ -10,11 +10,11 @@
         "entries": [
           {
             "product": "Гречка ",
-            "grams": 0
+            "grams": 149
           },
           {
             "product": "Киви",
-            "grams": 0
+            "grams": 34
           }
         ]
       },
@@ -25,19 +25,19 @@
         "entries": [
           {
             "product": "Свинина ",
-            "grams": 0
+            "grams": 47
           },
           {
             "product": "Картофель",
-            "grams": 0
+            "grams": 54
           },
           {
             "product": "Цветная капуста",
-            "grams": 0
+            "grams": 40
           },
           {
             "product": "Перец",
-            "grams": 0
+            "grams": 20
           }
         ]
       },
