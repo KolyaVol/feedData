@@ -38,6 +38,10 @@
           {
             "product": "Перец",
             "grams": 20
+          },
+          {
+            "product": "Молоко",
+            "grams": 0
           }
         ]
       },
@@ -73,6 +77,57 @@
       }
     ],
     "notes": "Оливковое "
+  },
+  {
+    "id": "1797498845141-smuh34x",
+    "date": "2026-12-18",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": ""
   },
   {
     "id": "1797322829557-7o1tf6f",
