@@ -55,8 +55,8 @@
         "kind": "evening",
         "entries": [
           {
-            "product": "Кефир ",
-            "grams": 0
+            "product": "Творог ",
+            "grams": 65
           },
           {
             "product": "Банан",
@@ -64,7 +64,7 @@
           },
           {
             "product": "Овсянка",
-            "grams": 107
+            "grams": 80
           }
         ]
       },
