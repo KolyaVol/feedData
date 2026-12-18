@@ -144,6 +144,14 @@
           {
             "product": "Пшено",
             "grams": 0
+          },
+          {
+            "product": "Яблоко",
+            "grams": 0
+          },
+          {
+            "product": "Груша",
+            "grams": 0
           }
         ]
       },
@@ -153,7 +161,7 @@
         "kind": "custom",
         "entries": [
           {
-            "product": "",
+            "product": "Йогурт ",
             "grams": 0
           }
         ]
