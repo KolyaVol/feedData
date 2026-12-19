@@ -96,7 +96,11 @@
         "kind": "morning",
         "entries": [
           {
-            "product": "",
+            "product": "Овсянка ",
+            "grams": 0
+          },
+          {
+            "product": "Киви",
             "grams": 0
           }
         ]
