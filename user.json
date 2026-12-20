@@ -49,6 +49,10 @@
           {
             "product": "Рис",
             "grams": 83
+          },
+          {
+            "product": "Яблоко",
+            "grams": 0
           }
         ]
       },
@@ -115,6 +119,10 @@
         "entries": [
           {
             "product": "Творог ",
+            "grams": 0
+          },
+          {
+            "product": "Овсянка",
             "grams": 0
           }
         ]
