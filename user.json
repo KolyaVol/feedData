@@ -49,6 +49,10 @@
           {
             "product": "Гречка ",
             "grams": 91
+          },
+          {
+            "product": "Кефир",
+            "grams": 0
           }
         ]
       },
@@ -58,7 +62,7 @@
         "kind": "custom",
         "entries": [
           {
-            "product": "",
+            "product": "Йогурт ",
             "grams": 0
           }
         ]
