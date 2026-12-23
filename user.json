@@ -1,5 +1,80 @@
 [
   {
+    "id": "1797929305508-jze9b84",
+    "date": "2026-12-23",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Кукуруза ",
+            "grams": 0
+          },
+          {
+            "product": "Хурма",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Индейка ",
+            "grams": 0
+          },
+          {
+            "product": "Картофель",
+            "grams": 0
+          },
+          {
+            "product": "Тыква",
+            "grams": 0
+          },
+          {
+            "product": "Брокколи",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кефир ",
+            "grams": 0
+          },
+          {
+            "product": "Ку",
+            "grams": 77
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Кунжутное "
+  },
+  {
     "id": "1797863625033-tsrtx87",
     "date": "2026-12-22",
     "meals": [
@@ -52,7 +127,7 @@
           },
           {
             "product": "Яблоко ",
-            "grams": 43
+            "grams": 37
           },
           {
             "product": "Мультизлаковая каша",
@@ -60,7 +135,7 @@
           },
           {
             "product": "Груша",
-            "grams": 47
+            "grams": 40
           }
         ]
       },
@@ -78,80 +153,13 @@
             "grams": 45
           },
           {
-            "product": "Грецкие орехи",
-            "grams": 0
+            "product": "Банан",
+            "grams": 76
           }
         ]
       }
     ],
     "notes": "Оливковое "
-  },
-  {
-    "id": "1797929305508-jze9b84",
-    "date": "2026-12-23",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Кукуруза ",
-            "grams": 0
-          },
-          {
-            "product": "Хурма",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Индейка ",
-            "grams": 0
-          },
-          {
-            "product": "Картофель",
-            "grams": 0
-          },
-          {
-            "product": "Тыква",
-            "grams": 0
-          },
-          {
-            "product": "Брокколи",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Йогурт ",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Кунжутное "
   },
   {
     "id": "1797758612005-2mxnlzd",
