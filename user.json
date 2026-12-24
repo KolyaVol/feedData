@@ -48,15 +48,15 @@
         "entries": [
           {
             "product": "Пшено ",
-            "grams": 190
+            "grams": 123
           },
           {
             "product": "Творог",
-            "grams": 0
+            "grams": 70
           },
           {
             "product": "Груша",
-            "grams": 44
+            "grams": 34
           }
         ]
       },
@@ -67,15 +67,19 @@
         "entries": [
           {
             "product": "Йогурт ",
-            "grams": 0
+            "grams": 100
           },
           {
             "product": "Кефирное суфле",
-            "grams": 0
+            "grams": 77
           },
           {
             "product": "Грецкие орехи",
-            "grams": 0
+            "grams": 4
+          },
+          {
+            "product": "Пшено",
+            "grams": 67
           }
         ]
       }
