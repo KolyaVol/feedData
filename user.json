@@ -24,12 +24,8 @@
         "kind": "lunch",
         "entries": [
           {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
             "product": "Свинина",
-            "grams": 0
+            "grams": 47
           },
           {
             "product": "Картофель",
