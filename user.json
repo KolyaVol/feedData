@@ -94,6 +94,10 @@
           {
             "product": "Овсянка ",
             "grams": 0
+          },
+          {
+            "product": "Хурма",
+            "grams": 0
           }
         ]
       },
@@ -103,7 +107,7 @@
         "kind": "lunch",
         "entries": [
           {
-            "product": "",
+            "product": "Свинина ",
             "grams": 0
           }
         ]
