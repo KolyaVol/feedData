@@ -33,15 +33,15 @@
           },
           {
             "product": "Картофель",
-            "grams": 0
+            "grams": 66
           },
           {
             "product": "Тыква",
-            "grams": 0
+            "grams": 67
           },
           {
             "product": "Спаржевая фасоль",
-            "grams": 0
+            "grams": 14
           }
         ]
       },
@@ -56,6 +56,10 @@
           },
           {
             "product": "Творог",
+            "grams": 0
+          },
+          {
+            "product": "Груша",
             "grams": 0
           }
         ]
