@@ -152,6 +152,10 @@
           {
             "product": "Груша",
             "grams": 0
+          },
+          {
+            "product": "Рис",
+            "grams": 0
           }
         ]
       },
@@ -161,7 +165,7 @@
         "kind": "custom",
         "entries": [
           {
-            "product": "",
+            "product": "Йогурт ",
             "grams": 0
           }
         ]
