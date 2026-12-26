@@ -74,10 +74,6 @@
             "grams": 100
           },
           {
-            "product": "Грецкие орехи",
-            "grams": 4
-          },
-          {
             "product": "Кефирное суфле",
             "grams": 84
           },
@@ -101,7 +97,7 @@
         "entries": [
           {
             "product": "Гречка ",
-            "grams": 0
+            "grams": 315
           },
           {
             "product": "Киви",
