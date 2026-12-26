@@ -48,19 +48,19 @@
         "entries": [
           {
             "product": "Творог ",
-            "grams": 0
+            "grams": 70
           },
           {
             "product": "Яблоко",
-            "grams": 0
+            "grams": 30
           },
           {
             "product": "Груша",
-            "grams": 0
+            "grams": 20
           },
           {
             "product": "Рис",
-            "grams": 177
+            "grams": 118
           }
         ]
       },
