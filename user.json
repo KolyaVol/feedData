@@ -130,7 +130,11 @@
         "kind": "evening",
         "entries": [
           {
-            "product": "Йогурт ",
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Кукуруза",
             "grams": 0
           }
         ]
