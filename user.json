@@ -1,5 +1,84 @@
 [
   {
+    "id": "1798361322404-47mrsad",
+    "date": "2026-12-28",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Кукуруза ",
+            "grams": 360
+          },
+          {
+            "product": "Киви",
+            "grams": 33
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Хек",
+            "grams": 0
+          },
+          {
+            "product": "Макароны",
+            "grams": 0
+          },
+          {
+            "product": "Перец",
+            "grams": 0
+          },
+          {
+            "product": "Спаржевая фасоль",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кролик ",
+            "grams": 0
+          },
+          {
+            "product": "Кукуруза",
+            "grams": 0
+          },
+          {
+            "product": "Яблоко",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Оливковое "
+  },
+  {
     "id": "1798275986628-pvfhq7g",
     "date": "2026-12-27",
     "meals": [
@@ -74,12 +153,8 @@
         "kind": "custom",
         "entries": [
           {
-            "product": "Йогурт ",
-            "grams": 0
-          },
-          {
-            "product": "Грецкие орехи",
-            "grams": 0
+            "product": "Банан ",
+            "grams": 36
           },
           {
             "product": "Гречка",
@@ -89,85 +164,6 @@
       }
     ],
     "notes": "Кунжутное "
-  },
-  {
-    "id": "1798361322404-47mrsad",
-    "date": "2026-12-28",
-    "meals": [
-      {
-        "id": "morning",
-        "name": "",
-        "kind": "morning",
-        "entries": [
-          {
-            "product": "Кукуруза ",
-            "grams": 0
-          },
-          {
-            "product": "Киви",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "lunch",
-        "name": "",
-        "kind": "lunch",
-        "entries": [
-          {
-            "product": "Хек",
-            "grams": 0
-          },
-          {
-            "product": "Макароны",
-            "grams": 0
-          },
-          {
-            "product": "Перец",
-            "grams": 0
-          },
-          {
-            "product": "Спаржевая фасоль",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "evening",
-        "name": "",
-        "kind": "evening",
-        "entries": [
-          {
-            "product": "Кролик ",
-            "grams": 0
-          },
-          {
-            "product": "Кукуруза",
-            "grams": 0
-          },
-          {
-            "product": "Яблоко",
-            "grams": 0
-          }
-        ]
-      },
-      {
-        "id": "custom-1792739043599-b8kyl2f",
-        "name": "Ужин",
-        "kind": "custom",
-        "entries": [
-          {
-            "product": "Йогурт ",
-            "grams": 0
-          },
-          {
-            "product": "Кефирное суфле",
-            "grams": 0
-          }
-        ]
-      }
-    ],
-    "notes": "Оливковое "
   },
   {
     "id": "1798207106517-v1nnrux",
