@@ -15,6 +15,10 @@
           {
             "product": "Киви",
             "grams": 25
+          },
+          {
+            "product": "Манго",
+            "grams": 87
           }
         ]
       },
@@ -73,6 +77,69 @@
       }
     ],
     "notes": "Кунжутное "
+  },
+  {
+    "id": "1798535839931-0515g31",
+    "date": "2026-12-30",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Овсянка ",
+            "grams": 0
+          },
+          {
+            "product": "Киви",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Говядина с печенью",
+            "grams": 0
+          },
+          {
+            "product": "Тыква",
+            "grams": 0
+          },
+          {
+            "product": "Картофель",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": ""
   },
   {
     "id": "1798361322404-47mrsad",
