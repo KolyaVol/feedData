@@ -63,15 +63,15 @@
         "entries": [
           {
             "product": "Йогурт ",
-            "grams": 0
+            "grams": 100
           },
           {
             "product": "Пшено ",
-            "grams": 171
+            "grams": 39
           },
           {
             "product": "Грецкие орехи",
-            "grams": 0
+            "grams": 5
           }
         ]
       }
