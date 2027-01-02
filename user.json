@@ -1,5 +1,262 @@
 [
   {
+    "id": "1798789746804-rv1xsmf",
+    "date": "2027-01-02",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Кукуруза ",
+            "grams": 164
+          },
+          {
+            "product": "Киви",
+            "grams": 32
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Индейка ",
+            "grams": 0
+          },
+          {
+            "product": "Брокколи",
+            "grams": 39
+          },
+          {
+            "product": "Морковь",
+            "grams": 0
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 162
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Кукуруза ",
+            "grams": 107
+          },
+          {
+            "product": "Биолакт",
+            "grams": 0
+          },
+          {
+            "product": "Манго",
+            "grams": 0
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Йогурт ",
+            "grams": 0
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 0
+          }
+        ]
+      }
+    ],
+    "notes": "Оливковое "
+  },
+  {
+    "id": "1798745087617-vojwaai",
+    "date": "2027-01-01",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Гречка ",
+            "grams": 166
+          },
+          {
+            "product": "Киви",
+            "grams": 36
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Индейка ",
+            "grams": 47
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 40
+          },
+          {
+            "product": "Картофель",
+            "grams": 17
+          },
+          {
+            "product": "Тыква",
+            "grams": 18
+          },
+          {
+            "product": "Брокколи",
+            "grams": 19
+          },
+          {
+            "product": "Морковь",
+            "grams": 29
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Творог ",
+            "grams": 35
+          },
+          {
+            "product": "Гречка",
+            "grams": 53
+          },
+          {
+            "product": "Ананас",
+            "grams": 58
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 50
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Творог ",
+            "grams": 65
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 57
+          },
+          {
+            "product": "Мультизлаковая каша",
+            "grams": 25
+          }
+        ]
+      }
+    ],
+    "notes": "Кунжутное "
+  },
+  {
+    "id": "1798692435798-owtx11c",
+    "date": "2026-12-31",
+    "meals": [
+      {
+        "id": "morning",
+        "name": "",
+        "kind": "morning",
+        "entries": [
+          {
+            "product": "Рис ",
+            "grams": 115
+          },
+          {
+            "product": "Киви",
+            "grams": 41
+          }
+        ]
+      },
+      {
+        "id": "lunch",
+        "name": "",
+        "kind": "lunch",
+        "entries": [
+          {
+            "product": "Говядина с печенью",
+            "grams": 45
+          },
+          {
+            "product": "Тыква",
+            "grams": 62
+          },
+          {
+            "product": "Картофель",
+            "grams": 38
+          },
+          {
+            "product": "Биолакт",
+            "grams": 83
+          },
+          {
+            "product": "Ананас",
+            "grams": 52
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "name": "",
+        "kind": "evening",
+        "entries": [
+          {
+            "product": "Рис ",
+            "grams": 82
+          },
+          {
+            "product": "Кефир",
+            "grams": 94
+          }
+        ]
+      },
+      {
+        "id": "custom-1792739043599-b8kyl2f",
+        "name": "Ужин",
+        "kind": "custom",
+        "entries": [
+          {
+            "product": "Рис",
+            "grams": 23
+          },
+          {
+            "product": "Йогурт",
+            "grams": 100
+          },
+          {
+            "product": "Кефирное суфле",
+            "grams": 52
+          }
+        ]
+      }
+    ],
+    "notes": "Оливковое "
+  },
+  {
     "id": "1798535839931-0515g31",
     "date": "2026-12-30",
     "meals": [
